@@ -1,6 +1,7 @@
 # Prochlorococcus-Nutrient-Trait-Analysis
 
 Title: Genomic traits reveal the global nutritional landscape of marine Prochlorococcus 
+
 Authors: Rebecca L. Maher1, Rayna Hamilton2, Clement Coclet3,4, Luke R. Thompson3,4, Harriet Alexander2, and Adam Martiny1,#
 
 Affiliation: 
